@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="공무원 여비 규정 별표 1·4와 하나은행 최종 매매기준율로 교육공무원 국외출장 일비·식비·숙박비를 원화로 계산합니다.">
+<meta name="description" content="공무원 여비 규정 별표 1·4와 하나은행 최종 현찰 살때 환로 교육공무원 국외출장 일비·식비·숙박비를 원화로 계산합니다.">
 <title>교육공무원 국외여행 체재비</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -392,6 +392,12 @@ body{margin:0}
   #tableWrap th{font-size:clamp(12px,.68vw,13px)}
   #tableWrap td{padding:clamp(11px,.75vw,14px) clamp(8px,.55vw,10px)}
   #tableWrap tr.tot td.won{font-size:clamp(16px,.9vw,17.5px)}
+}
+  @media (min-width:1001px){
+  .lodge .tip-wrap{position:relative}
+  .lodge .tip{left:50%;right:auto;width:320px;transform:translate(-50%,4px)}
+  .lodge .tip-wrap:hover .tip,.lodge .tip-wrap:focus-within .tip,.lodge .tip-wrap.show .tip{transform:translate(-50%,0)}
+  .lodge .tip::after{left:50%;right:auto}
 }
 </style>
 </head>
